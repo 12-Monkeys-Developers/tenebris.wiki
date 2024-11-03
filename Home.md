@@ -2,25 +2,25 @@
 <p>Vous trouverez une description des options, des différents types d'acteurs et d'objets., ainsi que les fonctionnalités du menu dédié :</p>
 <ul>
     <li>
-        <p>@UUID[.vfLYzlMNrj0JZbkv]{Options}</p>
+        <p>Options</p>
     </li>
     <li>
-        <p>@UUID[.PO8XO7Gy9Cc1nyli]{Menu Cthulhu Tenebris}</p>
+        <p>Menu Cthulhu Tenebris</p>
     </li>
     <li>
-        <p>@UUID[.boo9pJHjU1HiEMd6]{Acteurs}</p>
+        <p>Acteurs</p>
     </li>
     <li>
-        <p>@UUID[.Qaf4o20TZxBIHvIW]{Objets}</p>
+        <p>Objets</p>
     </li>
     <li>
-        <p>@UUID[.0K3jY1Dg4GzQkEbH]{Jets de dés}</p>
+        <p>Jets de dés</p>
     </li>
     <li>
-        <p>@UUID[.XR7olUjb6GtbWFYr]{Barre d'outils}</p>
+        <p>Barre d'outils</p>
     </li>
     <li>
-        <p>@UUID[.1jfmPSQQ1zlqLMMy]{Hooks}</p>
+        <p>Hooks</p>
     </li>
 </ul>
 <p></p>
