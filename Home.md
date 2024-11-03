@@ -2,25 +2,25 @@
 <p>Vous trouverez une description des options, des différents types d'acteurs et d'objets., ainsi que les fonctionnalités du menu dédié :</p>
 <ul>
     <li>
-        <p>Options</p>
+        <p>[Options](https://github.com/12-Monkeys-Developers/tenebris/wiki/Options)</p>
     </li>
     <li>
-        <p>Menu Cthulhu Tenebris</p>
+        <p>[Menu Cthulhu Tenebris](https://github.com/12-Monkeys-Developers/tenebris/wiki/Menu-Cthulhu-Tenebris)</p>
     </li>
     <li>
-        <p>Acteurs</p>
+        <p>[Acteurs](https://github.com/12-Monkeys-Developers/tenebris/wiki/Acteurs)</p>
     </li>
     <li>
-        <p>Objets</p>
+        <p>[Objets](https://github.com/12-Monkeys-Developers/tenebris/wiki/Objets)</p>
     </li>
     <li>
-        <p>Jets de dés</p>
+        <p>[Jets de dés](https://github.com/12-Monkeys-Developers/tenebris/wiki/Jets-de-d%C3%A9s)</p>
     </li>
     <li>
-        <p>Barre d'outils</p>
+        <p>[Barre d'outils](https://github.com/12-Monkeys-Developers/tenebris/wiki/Barre-d'outils)</p>
     </li>
     <li>
-        <p>Hooks</p>
+        <p>[Hooks](https://github.com/12-Monkeys-Developers/tenebris/wiki/Hooks)</p>
     </li>
 </ul>
 <p></p>
