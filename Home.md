@@ -1,5 +1,5 @@
 <p>Bienvenue dans le système Cthulhu Tenebris.</p>
-<p>Vous trouverez une description des options, des différents types d'acteurs et d'objets., ainsi que les fonctionnalités du menu dédié :</p>
+<p>Vous trouverez une description des différentes fonctionnalités du système :</p>
 <ul>
     <li>
         <p>Options</p>
@@ -20,7 +20,10 @@
         <p>Barre d'outils</p>
     </li>
     <li>
-        <p>Hooks</p>
+        <p>Hooks (pour les développeurs)</p>
+    </li>
+    <li>
+        <p>Syntaxe spéciale</p>
     </li>
 </ul>
 <p></p>
