@@ -7,6 +7,4 @@
 <p>Entre [] : il <strong>faut</strong> écrire la ressource ou la sauvegarde concernée, à savoir les mots clés suivants, en minuscule : rob, dex, int, per, vol, oeil, verbe, san, bourse, magieEntre {} : il est possible d'écrire un texte qui sera affiché dans le titre de la demande dans le chat. Entre () : il est possible de préciser un avantage ou désavantage : --, - , + ou ++ Ne rien mettre pour un jet normal.</p>
 <p>L'avantage ou désavantage sera prépositionné dans la fenêtre de jet. A noter que l'avantage n'est pris en compte que pour les jets de sauvegarde.<br></p>
 <p>Exemple oour demander un jet de robustesse avec désavantage pour résister à un poison</p>
-<p>La syntaxe sera donc : AROBASESjet[rob]{Résister au poison}(-)</p>
-<p>Le résultat sera : @jet[rob]{Résister au poison}(-)</p>
-<p></p>
+<p>La syntaxe sera donc : @jet[rob]{Résister au poison}(-)</p>
