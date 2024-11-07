@@ -1,4 +1,4 @@
-<p>Il faut qu'une scène existe dans le monde pour que le menu apparaisse dans la partie gauche de Foundry, à la fin.</p>
+<p>Il faut qu'une scène existe dans le monde pour que le menu apparaisse dans la partie gauche de Foundry, à la fin des menus de Foundry.</p>
 <p>Cliquer sur un des sous-menus permet de faire apparaitre ou disparaitre la fenêtre concernée.</p>
 <p>Ce menu propose deux actions :</p>
 <ul>
